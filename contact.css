@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    margin-top: 20px;
+    background-color: rgb(134, 132, 132);
+    margin-bottom: 20px;
+}
+.card{
+    height: 550px;
+    background-color: rgb(255, 255, 255);
+    width: 600px;
+    font-family: 'Courier New', Courier, monospace;
+    flex-direction: column;
+    box-shadow: 0 5px 10px;
+    border-radius: 25px;   
+}
+.aa{
+    
+    flex-direction: column;
+    margin: 15px;
+}
+.ww{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+
+}
+.aa input{
+padding: 9px 33px;
+
+}
+label{
+    display: block;
+    padding-bottom: 5px;
+    font-weight: bold;
+    color: rgb(82, 80, 80);
+}
+.bb{
+    flex-direction: row;
+    margin: 15px;   
+}
+.cc{
+    margin: 5px;
+    gap: 15px;
+    margin-left: 12px;
+}
+.dd{
+    margin: 15px;
+}
+.ee{
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+}
+.ff{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+}
+.gg{
+    background-color: rgb(17, 164, 85);
+     border: none;
+     padding: 15px;
+     width: 90%;
+     color: white;  
+}
+h1{
+    margin-left: 35px;
+    margin-top: 15px;
+}
+.Email{
+    width: 88%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+label .b1{
+    font-size: medium;
+    margin-top: 10px;
+    display: block;
+    padding-bottom: 2%;
+    font-weight: bold;
+}
+.co{
+    margin: 10px;
+}
+.ce{
+    margin: 10px;   
+}
+.b1{
+    display: block;
+    margin-top: 20px;
+}
+.Email{
+    width: 100%;
+    margin-right: 50px;
+}
+.msg{
+    width: 470px;
+    height: 50px;
+}
+button{
+    cursor: pointer;
+    border-radius: 15px;
+}
+.tt button{
+    
+    all: unset;
+    border: 1px solid gray;
+}
+.LL{
+    gap: 10px;
+}
+.ss{
+    width: 200px;
+}
+.tt button{
+    width: 260px;
+}
